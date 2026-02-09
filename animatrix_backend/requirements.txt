@@ -1,0 +1,26 @@
+# --- Core API & Agent ---
+fastapi
+uvicorn[standard]
+celery
+redis
+python-dotenv
+
+# --- Databases ---
+psycopg2-binary
+pymongo
+sqlalchemy
+alembic
+uuid
+
+# --- Scraping & AI ---
+scrapy
+google-search-results # This is the SerpApi client
+transformers
+torch
+lxml
+beautifulsoup4
+requests
+
+# --- Data & Recs (for later) ---
+pandas
+scikit-learn
